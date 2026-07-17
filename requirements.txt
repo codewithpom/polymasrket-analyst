@@ -1,0 +1,4 @@
+requests>=2.31
+websocket-client>=1.7
+py-clob-client>=0.17
+python-dotenv>=1.0

@@ -1,0 +1,20 @@
+[Unit]
+Description=Polymarket negRisk multi-bucket arbitrage scanner
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/user/polymasrket-analyst
+ExecStart=/home/user/polymasrket-analyst/.venv/bin/python /home/user/polymasrket-analyst/main.py
+Restart=always
+RestartSec=5
+# Default is scan/alert/paper. Uncomment to arm live trading (requires POLY_* creds).
+# Environment=LIVE=1
+Environment=PYTHONUNBUFFERED=1
+# EnvironmentFile=/home/user/polymasrket-analyst/.env
+StandardOutput=append:/home/user/polymasrket-analyst/logs/service.out
+StandardError=append:/home/user/polymasrket-analyst/logs/service.err
+
+[Install]
+WantedBy=multi-user.target
