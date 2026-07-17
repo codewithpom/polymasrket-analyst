@@ -1,0 +1,23 @@
+{
+  "bankroll": 500,
+  "min_profit_usd": 1.0,
+  "min_profit_frac": 0.005,
+  "min_liquidity": 500,
+  "min_outcomes": 2,
+  "max_outcomes": 30,
+  "test_sizes": [20, 50, 100, 250],
+  "watchlist_size": 30,
+  "sweep_interval_sec": 600,
+  "discovery_interval_sec": 600,
+  "staleness_alert_sec": 300,
+  "max_basket_notional": 200,
+  "max_basket_frac": 0.10,
+  "max_exec_per_hour": 3,
+  "max_exec_per_day": 10,
+  "daily_loss_halt_frac": 0.03,
+  "partial_max_hold_sec": 30,
+  "http_min_interval_sec": 0.12,
+  "gamma_base": "https://gamma-api.polymarket.com",
+  "clob_base": "https://clob.polymarket.com",
+  "clob_ws": "wss://ws-subscription-clob.polymarket.com/ws/market"
+}
